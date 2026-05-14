@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "889986596980",
+    "project_id": "codebank-bipr9",
+    "storage_bucket": "codebank-bipr9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:889986596980:android:1e73953e989925baea5121",
+        "android_client_info": {
+          "package_name": "com.ksheerasagara.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "889986596980-klgg2p53bs5p3ghc8usuvqqe9e4o5pcj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAA9IeQgectfcK_bp84wICveUshn-9GCDg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "889986596980-klgg2p53bs5p3ghc8usuvqqe9e4o5pcj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:889986596980:android:6be7b0014202e8ebea5121",
+        "android_client_info": {
+          "package_name": "com.mindmatrix.internapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "889986596980-klgg2p53bs5p3ghc8usuvqqe9e4o5pcj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAA9IeQgectfcK_bp84wICveUshn-9GCDg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "889986596980-klgg2p53bs5p3ghc8usuvqqe9e4o5pcj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

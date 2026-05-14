@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.KsheeraSagara" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowSplashScreenBackground">#F7FBF6</item>
+    </style>
+</resources>
